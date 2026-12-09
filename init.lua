@@ -20,8 +20,8 @@ require("config.tailwind-sort").setup()
 
 ------------------------------- [Default Theme] -------------------------------
 
--- The colorscheme is owned by auto-dark-mode.nvim (see lua/plugins/themes.lua),
--- which follows the OS appearance: tokyonight-night (dark) / tokyonight-day
--- (light). It runs during lazy setup above, so no colorscheme is set here.
+-- The colorscheme is set by tokyonight during lazy setup above (see
+-- lua/plugins/themes.lua). It follows the terminal's light/dark background:
+-- tokyonight night (dark) / day (light). No colorscheme is set here.
 
 require("config.commands")
